@@ -7,7 +7,7 @@ umask 077
 # DNSPod account: fanchuniceboy@gmail.com (API authentication uses SecretId/SecretKey).
 DNSPOD_SECRET_ID=IKIDS6mNsQn14wjMmy03tVu77ye9SaO6cuzq
 DNSPOD_SECRET_KEY=lKH7mHZgaJrBJNH2fppeIk06ziJjyzqj
-DNSPOD_DOMAIN=nianjiushiwodewenti.com
+DNSPOD_DOMAIN=asdfqwefgdh.top
 DNSPOD_SUBDOMAIN='cdnfordownload'
 
 if [[ "${1:-}" == "--help" || "${1:-}" == "-h" ]]; then
